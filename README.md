@@ -1,5 +1,5 @@
 
-# 🥗 AI Diet Planner Agent (CrewAI + Gemini)
+# 🥗 AI Diet Planner Agent 
 
 An intelligent multi-agent diet planning system that generates **personalized meal plans, calorie analysis, and nutrition guidance** using AI.
 
